@@ -40,6 +40,5 @@ Column Name | Data Type | Details
 `location` |string| not null
 `body`|string|not null
 `user_id`|string|not null, indexed, unique
-`project_id`|string|not null, indexed, unique
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
