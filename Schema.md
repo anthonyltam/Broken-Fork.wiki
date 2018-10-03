@@ -23,6 +23,8 @@ Column Name | Data Type | Details
 Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
+`username` |string| not null
+`location` |string| not null
 `body`|string|not null
 `user_id`|string|not null, indexed, unique
 `project_id`|string|not null, indexed, unique
