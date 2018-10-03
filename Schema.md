@@ -32,6 +32,14 @@ Column Name | Data Type | Details
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
+## `images`
+Column Name | Data Type | Details
+--- | --- | ---
+`id` | integer | not null, primary key
+`image`|blob|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
+
 ## `comments`
 Column Name | Data Type | Details
 --- | --- | ---
