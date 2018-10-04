@@ -1,23 +1,27 @@
 ```
 {
   entities: {
-    chirps: {
+    Couches: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-        likerIds: [11, 25]
+        location: "san francisco",
+        title: "blue couch",
+        host: "and tony"
+        hostId: 12,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-        likerIds: []
+        location: "san francisco",
+        body: "orange couch",
+        host: "snorlax"
+        hostId: 25,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        location: "new york",
+        body: "green couch",
+        host: "bob"
+        hostId: 11,
         likerIds: [25]
       }
     },
