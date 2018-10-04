@@ -15,6 +15,7 @@ Column Name | Data Type | Details
 Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
+`description`|string|not null
 `location`|string|not null
 `host` |string| not null
 `host_id` |integer| not null
