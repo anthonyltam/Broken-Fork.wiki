@@ -1,7 +1,7 @@
 ```
 {
   entities: {
-    Couches: {
+    couches: {
       1: {
         id: 1,
         location: "san francisco",
