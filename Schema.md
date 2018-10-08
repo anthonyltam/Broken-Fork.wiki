@@ -11,13 +11,12 @@ Column Name | Data Type | Details
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
-## `couch`
+## `spots`
 Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
 `description`|string|not null
 `location`|string|not null
-`host` |string| not null
 `host_id` |integer| not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
