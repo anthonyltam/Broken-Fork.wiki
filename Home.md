@@ -2,8 +2,10 @@ Welcome to the couch-surfing wiki!
 ------------------
 Table Of Contents 
 
-[Content](content)
+* [Content](content)
 
-[Schema](schema)
+* [Schema](schema)
 
-[State](state)
+* [State](state) 
+
+* [Endpoints](endpoints)
