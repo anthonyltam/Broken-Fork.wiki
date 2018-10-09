@@ -6,12 +6,12 @@ Session
 * POST /api/session
 * DELETE /api/session
 
-Spots
-* GET /api/spots(index)
-* POST /api/spots
-* GET /api/spots/:id
-* PATCH /api/spots/:id
-* DELETE /api/spots/:id
+Restaurants
+* GET /api/(index)
+* POST /api/restaurants
+* GET /api/restaurants/:id
+* PATCH /api/restaurants/:id
+* DELETE /api/restaurants/:id (NOT SURE IF THIS FUNCTIONALITY SHOULD BE INCLUDED)
 
 Reviews
 * GET /api/reviews(index)
