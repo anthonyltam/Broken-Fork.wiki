@@ -1,4 +1,4 @@
-Welcome to the couch-surfing wiki!
+Welcome to the OpenTable wiki!
 ------------------
 Table Of Contents 
 
