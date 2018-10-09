@@ -15,7 +15,7 @@ Column Name | Data Type | Details
 Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
-`title` | string | not null
+`name` | string | not null
 `description`|string|not null
 `location`|string|not null, unique
 `user_id` |integer| not null
@@ -50,6 +50,6 @@ Column Name | Data Type | Details
 `username` |string| not null
 `location` |string| not null
 `body`|string|not null
-`user_id`|string|not null, indexed, unique
+`user_id`|string|not null, indexed
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
