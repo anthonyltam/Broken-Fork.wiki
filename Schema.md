@@ -56,4 +56,10 @@ Column Name | Data Type | Details
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
-FAVORITES (joins table of user id and rest id)
+## `favorites`
+Column Name | Data Type | Details
+--- | --- | ---
+`user_id`|integer|not null, indexed
+`restaurant_id`|integer|not null, indexed
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
