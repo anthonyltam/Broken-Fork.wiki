@@ -1,6 +1,7 @@
 ```
 {
   entities: {
+
     restaurants: {
       1: {
         id: 1,
@@ -50,6 +51,7 @@
          user_id: 2
       }
     },
+
     favorites: {
       1: {
          user_id: 1,
