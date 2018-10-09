@@ -12,4 +12,3 @@ Table Of Contents
 
 * [Endpoints](endpoints)
 
-* [MVPs](mvplist)
