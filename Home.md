@@ -4,6 +4,8 @@ Table Of Contents
 
 * [Content](content)
 
+* [Frontend Routes](frontend-routes)
+
 * [Backend Routes](Backend-Routes)
 
 * [Endpoints](endpoints)
@@ -13,6 +15,7 @@ Table Of Contents
 * [Schema](schema)
 
 * [State](state) 
+
 
 
 
