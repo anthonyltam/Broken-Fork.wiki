@@ -4,7 +4,7 @@ Table Of Contents
 
 * [Content](content)
 
-* [Backend Routes](backendroutes)
+* [BackendRoutes](backendroutes)
 
 * [Schema](schema)
 
