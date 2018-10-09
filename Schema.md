@@ -11,24 +11,26 @@ Column Name | Data Type | Details
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
-## `spots`
+## `restaurants`
 Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
+`title` | string | not null
 `description`|string|not null
-`location`|string|not null
-`host_id` |integer| not null
+`location`|string|not null, unique
+`user_id` |integer| not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
-## `event`
+(unsure of user_id... restaurant should belong to a user)
+## `rezzies`
 Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
-`title` |string| not null
+`number_of_guests` |integer| not null
 `location`|string|not null
-`host` |string| not null
-`host_id` |integer| not null
+`time` |time| not null
+`restaurant_id` |integer| not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
@@ -37,6 +39,7 @@ Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
 `image`|blob|not null
+`restaurant_id` | integer | not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
