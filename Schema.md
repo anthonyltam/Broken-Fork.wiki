@@ -55,3 +55,5 @@ Column Name | Data Type | Details
 `user_id`|string|not null, indexed
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
+
+FAVORITES (joins table of user id and rest id)
