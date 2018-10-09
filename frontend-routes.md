@@ -1,7 +1,7 @@
 - Root
   - App
   - NavBar
-     - main component goes here)
+     - (main component goes here)
   - Footer
 
 The following routes, defined in App, will render components between NavBar and Footer.
@@ -14,11 +14,16 @@ The following routes, defined in App, will render components between NavBar and 
   - SessionForm
 - /Restaurants
   - RestaurantIndex
-     - RestaurantIndexItem
+     - RestaurantIndexItem 
+       - (reviews can be seen on this page)
+       - (rezzies can be made on this page)
 
+- /Reservations
+  - ReservationsIndex
 - /users/:userId
   - ProfileComponent
     - Favorite Restaurants
+
 
 
 
