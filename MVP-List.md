@@ -10,13 +10,15 @@
 ### 3. Restaurant (3 days)
 * Index + show page
 
-### 4. Reviews (2 days)
+### 4. Reservations (2 day)
+* Users have a private dashboard to view upcoming and past reservations
+* Users have a public profile how many reviews they have made
+
+### 5. Reviews (2 days)
 * Logged in users can make/edit reviews
 * The review count is displayed for each restaurant
 
-### 5. Dashboard and Profile (1 day)
-* Users have a private dashboard to view upcoming and past reservations
-* Users have a public profile how many reviews they have made
+
 
 ### 6. Tag Users (1 day)
 * Users can tag other user's reviews as helpful
