@@ -1,43 +1,54 @@
 ```
 {
   entities: {
-    couches: {
+    restaurants: {
       1: {
         id: 1,
+        name: 'feebo'
         location: "san francisco",
-        description: "blue couch",
-        host: "and tony"
-        hostId: 12,
+        description: "feebo food",
+        userId: 12
       },
       2: {
         id: 2,
+        name: 'feebee'
         location: "san francisco",
-        description: "orange couch",
-        host: "snorlax"
-        hostId: 25,
+        description: "orange feebo",
+        userId: 25
       },
       3: {
         id: 3,
+        name: 'feeeboooooo'
         location: "new york",
-        description: "green couch",
-        host: "bob"
-        hostId: 11,
-        likerIds: [25]
+        description: "green feebo",
+        userId: 11
       }
     },
+
     users: {
       11: {
         id: 11,
         username: "feebo",
-        couchIds: [1, 3]
-        
+        reviews: [1, 3]
       },
       25: {
         id: 25,
         username: "blue feebo",
-        couchIds: [2],
+        reviews: [2],
       }
-    }
+    },
+    
+    reviews: {
+      1: {
+         id: 1,
+         username: 'avojadosAllDay',
+         user_id: 1
+      },
+      2: {
+         id: 2,
+         username: 'baconlover123',
+         user_id: 2
+      }
   },
   ui: {
     loading: true/false
