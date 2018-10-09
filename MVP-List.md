@@ -7,9 +7,8 @@
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (writing reviews & creating restaurants)
 
-### 3. Users (3 days)
-* Logged in users can create, make reservations at restaurants
-* Users can view a list of restaurants
+### 3. Restaurant (3 days)
+* Index + show page
 
 ### 4. Reviews (2 days)
 * Logged in users can make/edit reviews
