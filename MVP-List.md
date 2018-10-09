@@ -20,8 +20,7 @@
 
 
 
-### 6. Tag Users (1 day)
-* Users can tag other user's reviews as helpful
-* Users can report other user's reviews
+### 6. Favorites (2 days)
+* Users can star/favorite a restaurant (userId restaurantId)
 
 ### 7. Production README (1 day)
