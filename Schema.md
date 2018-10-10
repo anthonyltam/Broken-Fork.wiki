@@ -19,6 +19,8 @@ Column Name | Data Type | Details
 `description`|string|not null
 `location`|string|not null, unique
 `tables`|integer|not null
+`hours_of_operation`|string|not null
+`cuisines`|string|not null
 `user_id` |integer| not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
