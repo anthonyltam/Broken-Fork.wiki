@@ -1,6 +1,6 @@
 Welcome to the OpenTable wiki!
 
-[Live Sitee](https://bent-fork.herokuapp.com/)
+[Live Site](https://bent-fork.herokuapp.com/)
 ------------------
 Table Of Contents 
 
