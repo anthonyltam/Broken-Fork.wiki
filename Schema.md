@@ -24,8 +24,7 @@ Column Name | Data Type | Details
 `user_id` |integer| not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
-
-(unsure of user_id... restaurant should belong to a user)
+* user_id references the users table
 ## `rezzies`
 Column Name | Data Type | Details
 --- | --- | ---
@@ -45,14 +44,18 @@ Column Name | Data Type | Details
 `username` |string| not null
 `location` |string| not null
 `body`|string|not null
-`user_id`|string|not null, indexed
+`user_id`|string|not null, indexed, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
+* user_id references the users table.
 
 ## `favorites`
 Column Name | Data Type | Details
 --- | --- | ---
-`user_id`|integer|not null, indexed
-`restaurant_id`|integer|not null, indexed
+`user_id`|integer|not null, foreign key, indexed
+`restaurant_id`|integer|not null, foreign key, indexed
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
+
+* user_id references the users table
+* restaurant_id references the restaurants table
