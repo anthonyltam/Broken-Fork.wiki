@@ -1,6 +1,8 @@
 ## HTML 
 * GET / StaticPagesController#root
+--------------------------------
 
+## API Endpoints
 ## Users
 * POST /api/users
 * PATCH /api/users
