@@ -17,7 +17,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
      - `RestaurantIndexItem` 
        - (reviews can be seen on this page)
        - (rezzies can be made on this page)
-
 - `/Reservations`
   - `ReservationsIndex`
 - `/users/:userId`
