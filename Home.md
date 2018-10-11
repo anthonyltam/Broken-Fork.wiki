@@ -1,6 +1,6 @@
 Welcome to the Broken Fork wiki!
 
-[Live Site](https://bent-fork.herokuapp.com/)
+[Live Site](https://broken-fork.herokuapp.com/#/)
 ------------------
 Table Of Contents 
 
