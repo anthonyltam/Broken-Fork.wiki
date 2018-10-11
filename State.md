@@ -65,7 +65,8 @@
   },
 
   ui: {
-    loading: true/false
+    loading: true/false,
+    modal
   },
 
   errors: {
