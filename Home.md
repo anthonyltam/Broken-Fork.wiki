@@ -10,8 +10,6 @@ Table Of Contents
 
 * [Backend Routes](Backend-Routes)
 
-* [Endpoints](endpoints)
-
 * [MVP List](mvp-list)
 
 * [Schema](schema)
