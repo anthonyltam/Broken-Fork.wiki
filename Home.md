@@ -12,7 +12,7 @@ Table Of Contents
 
 * [Endpoints](endpoints)
 
-* [MVP](mvp-list)
+* [MVP List](mvp-list)
 
 * [Schema](schema)
 
