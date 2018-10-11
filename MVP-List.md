@@ -1,6 +1,6 @@
-Broken Fork, an Open Table clone, is an application that allows users to quickly make reservations at restaurants with the simple click of a button!
-
 ## MVP LIST
+------------------------
+Broken Fork, an Open Table clone, is an application that allows users to quickly make reservations at restaurants with the simple click of a button!
 
 ### 1. Hosting on Heroku (1 day)
 
