@@ -3,24 +3,24 @@
 --------------------------------
 
 ## API Endpoints
-## `Users`
+## `users`
 * `POST /api/users` - create user
 * `PATCH /api/users` - edit user
 
-## `Session`
+## `session`
 * `POST /api/session` - login user
 * `DELETE /api/session` - logout user
 
-## `Restaurants`
+## `restaurants`
 * `GET /api/(index)` - shows all restaurants
 * `GET /api/restaurants/:id` - show restaurant
 
-## `Reviews`
+## `reviews`
 * `POST /api/reviews` - create review
 * `PATCH /api/reviews/:id` - edit review
 * `DELETE /api/reviews/:id` - delete review
 
-## `Rezzies`
+## `rezzies`
 * `GET /api/reservations(index)` - show all rezzies
 * `POST /api/reservations` - make rezzie
 * `PATCH /api/reservations/:id` - edit rezzie
