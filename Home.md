@@ -4,8 +4,6 @@ Welcome to the Broken Fork wiki!
 ------------------
 Table Of Contents 
 
-* [Content](content)
-
 * [Frontend Routes](frontend-routes)
 
 * [Backend Routes](Backend-Routes)
