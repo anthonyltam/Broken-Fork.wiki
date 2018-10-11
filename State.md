@@ -42,12 +42,10 @@
     reviews: {
       1: {
          id: 1,
-         username: 'avojadosAllDay',
          user_id: 1
       },
       2: {
          id: 2,
-         username: 'baconlover123',
          user_id: 2
       }
     },
