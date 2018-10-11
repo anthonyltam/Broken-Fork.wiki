@@ -10,7 +10,7 @@ Broken Fork, an Open Table clone, is an application that allows users to quickly
 * Users can't use certain features without logging in (writing reviews & creating restaurants)
 
 ### 3. Restaurant (3 days)
-* Index + show page
+* Users are able to view all restaurants and show their respective show pages
 
 ### 4. Reservations (2 day)
 * Users have a private dashboard to view upcoming and past reservations
@@ -19,8 +19,6 @@ Broken Fork, an Open Table clone, is an application that allows users to quickly
 ### 5. Reviews (2 days)
 * Logged in users can make/edit reviews
 * The review count is displayed for each restaurant
-
-
 
 ### 6. Favorites (2 days)
 * Users can star/favorite a restaurant (userId restaurantId)
