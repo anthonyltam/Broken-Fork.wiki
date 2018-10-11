@@ -31,7 +31,6 @@ Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
 `number_of_guests` |integer| not null
-`location`|string|not null
 `start_time` |time| not null
 `end_time` |time| not null
 `restaurant_id` |integer| not null
