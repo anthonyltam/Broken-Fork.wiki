@@ -22,7 +22,6 @@ Column Name | Data Type | Details
 `tables`|integer|not null
 `hours_of_operation`|string|not null
 `cuisines`|string|not null
-`user_id` |integer| not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 * user_id references the users table
